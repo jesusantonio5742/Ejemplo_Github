@@ -1,0 +1,17 @@
+git init
+git add .
+git status
+git commit -m "Version original del proyecto"
+#En este paso se modifica el título del histograma en Sublime Text
+git add "Histogramas en Python sin funciones.py"
+git commit -m "Cambio de título del Histograma"
+git log --oneline
+git reset --hard 04a2152
+#En este paso se reestablece el título del histograma
+git commit -am "agregué mi nombre a la imagen"
+#En este paso se hace la conexión con Github
+git remote add origin https://github.com/DanielHerrera7534/Ejemplo_Github.git
+git push -u origin main
+#Si hay un error y no se sincroniza se debe forzar la sincronización con el siguiente comando:
+git push -u origin main --force
+#Ya se puede consultar el historial de versiones desde Github
